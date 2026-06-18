@@ -1,0 +1,17 @@
+{
+  "name": "understand-anything",
+  "owner": {
+    "name": "Egonex"
+  },
+  "metadata": {
+    "description": "LLM-powered codebase analysis producing interactive knowledge graphs, guided tours, and deep-dive explanations",
+    "version": "2.8.0"
+  },
+  "plugins": [
+    {
+      "name": "understand-anything",
+      "source": "understand-anything-plugin",
+      "description": "AI-powered codebase understanding — analyze, visualize, and explain any project"
+    }
+  ]
+}
